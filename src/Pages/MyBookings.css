@@ -1,0 +1,143 @@
+
+.my-bookings-page {
+  min-height: 100vh;
+  background: #f8fafc;
+  padding: 65px 20px;
+}
+
+.my-bookings-container {
+  max-width: 1000px;
+  margin: auto;
+}
+
+.my-bookings-tag {
+  color: #137d70;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.my-bookings-container h1 {
+  font-size: 36px;
+  color: #172033;
+  margin: 12px 0;
+}
+
+.my-bookings-container > p {
+  color: #64748b;
+  margin-bottom: 30px;
+}
+
+.my-bookings-list {
+  display: grid;
+  gap: 18px;
+}
+
+.my-booking-card {
+  background: white;
+  border: 1px solid #e5eaf0;
+  border-radius: 14px;
+  padding: 25px;
+}
+
+.my-booking-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.booking-number {
+  color: #137d70;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.my-booking-top h3 {
+  margin-top: 8px;
+  color: #172033;
+  font-size: 20px;
+}
+
+.booking-status {
+  padding: 8px 13px;
+  border-radius: 20px;
+  background: #eaf5f2;
+  color: #137d70;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.booking-status.accepted,
+.booking-status.completed {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.booking-status.cancelled {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.booking-status.on-the-way,
+.booking-status.in-progress {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.my-booking-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+  margin-top: 22px;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.my-booking-details span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.booking-address {
+  margin-top: 15px;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.booking-message {
+  padding: 40px 10px;
+  text-align: center;
+  color: #64748b;
+}
+
+.booking-error {
+  color: #dc2626;
+}
+
+.empty-bookings {
+  text-align: center;
+  background: white;
+  border: 1px solid #e5eaf0;
+  border-radius: 14px;
+  padding: 55px 20px;
+  color: #64748b;
+}
+
+.empty-bookings svg {
+  color: #137d70;
+  margin-bottom: 15px;
+}
+
+.empty-bookings h3 {
+  color: #172033;
+  margin-bottom: 8px;
+}
+
+@media (max-width: 550px) {
+  .my-booking-top {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
