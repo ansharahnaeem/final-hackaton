@@ -1,8 +1,8 @@
 
 import { useEffect, useState } from "react";
 import { CheckCircle, Clock, MapPin, RefreshCw } from "lucide-react";
-import Navbar from "../components/Navbar";
-import api from "../services/api";
+import Navbar from "../Components/Navbar";
+import api from "../Services/api";
 import "./ProviderDashboard.css";
 
 function ProviderDashboard() {

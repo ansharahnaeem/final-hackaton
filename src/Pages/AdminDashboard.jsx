@@ -1,8 +1,8 @@
 
 import { useEffect, useState } from "react";
 import { Users, ClipboardList, CheckCircle, RefreshCw } from "lucide-react";
-import Navbar from "../components/Navbar";
-import api from "../services/api";
+import Navbar from "../Components/Navbar";
+import api from "../Services/api";
 import "./AdminDashboard.css";
 
 function AdminDashboard() {
